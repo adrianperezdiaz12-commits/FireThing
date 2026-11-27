@@ -1,2 +1,0 @@
-# FireThing
-IDK man
